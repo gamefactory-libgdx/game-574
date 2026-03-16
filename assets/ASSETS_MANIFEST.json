@@ -1,0 +1,36 @@
+{
+  "archetype": "flappy-bird",
+  "selection": {
+    "sprites/character": {
+      "pack": "Pirate-Bomb",
+      "source": "itch",
+      "path": "itch/pixelfrog/Pirate-Bomb",
+      "type": "character",
+      "theme": [
+        "fantasy",
+        "pirate"
+      ],
+      "png_count": 781
+    },
+    "backgrounds/menu": {
+      "pack": "free-crystal-cave-pixel-art-backgrounds",
+      "source": "craftpix",
+      "path": "craftpix/backgrounds/free-crystal-cave-pixel-art-backgrounds",
+      "type": "background",
+      "theme": [
+        "nature"
+      ],
+      "png_count": 54
+    },
+    "backgrounds/game": {
+      "pack": "free-desert-oasis-pixel-art-background-pack",
+      "source": "craftpix",
+      "path": "craftpix/backgrounds/free-desert-oasis-pixel-art-background-pack",
+      "type": "background",
+      "theme": [
+        "nature"
+      ],
+      "png_count": 58
+    }
+  }
+}
